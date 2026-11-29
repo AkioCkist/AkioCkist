@@ -37,7 +37,7 @@
 <br/>
 
 <p align="center">
-  <sub>━━━━━━━━━━━━━━━━━━━━ ━━━━━━━━━━━━━━━━━━━━</sub>
+  <sub> ૮₍ ˃ ⤙ ˂ ₎ა </sub>
 </p>
 
 <div align="center">
