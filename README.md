@@ -79,7 +79,7 @@
     <a href="https://github.com/AkioCkist/daily_vocabulary"><img width="32%" src="https://github-stats-extended.vercel.app/api/pin/?username=AkioCkist&repo=daily_vocabulary&bg_color=343A3C&title_color=EBFEFF&text_color=EBFEFF&icon_color=597E87&border_color=2A6568&description_lines_count=3&show_icons=false&card_width=400" alt="daily_vocabulary"></a>
   </p>
 
-<p align="left">
+<p align="center">
   <a href="https://github.com/AkioCkist?tab=repositories"><img alt="All Repositories" src="https://img.shields.io/badge/%E2%86%97-VIEW_ALL_REPOSITORIES-2A6568?style=for-the-badge&labelColor=343A3C"></a>
 </p>
 </details>
