@@ -1,12 +1,12 @@
 <!-- Welcome to my Readme.md code, feel free to clone my template as you needed just gimme a hug as credit, thanks <3 -->
 <p align="center">
-  <img src="./logo.png" alt="Logo" ">
+  <img src="./logo.png" alt="Logo">
 </p>
 
 <p align="center">
   <!-- Typing SVG by DenverCoder1 - https://github.com/DenverCoder1/readme-typing-svg -->
   <a href="https://github.com/DenverCoder1/readme-typing-svg">
-    <img src="https://readme-typing-svg.demolab.com/?lines=Full-stack%20Web%20And%20App%20Developer;Sleepy%20Weeb;Femboy%20Enjoyer;What%20You%20See%20Is%20What%20You%20Get&font=Fira%20Code&center=true&width=440&height=45&color=f75c7e&vCenter=true&pause=200&size=22" /></a>
+    <img src="https://readme-typing-svg.demolab.com/?lines=Full-stack%20Web%20And%20App%20Developer;Sleepy%20Weeb;Femboy%20Enjoyer;What%20You%20See%20Is%20What%20You%20Get&font=Fira%20Code&center=true&width=560&height=45&color=597E87&vCenter=true&pause=200&size=22" /></a>
 </p>
 
 <!-- Social icons section -->
@@ -28,9 +28,15 @@
 <!-- Badges with custom icons - https://github.com/DenverCoder1/custom-icon-badges -->
 <!-- View counter - https://github.com/DenverCoder1/Simple-View-Counter -->
 <p align="center">
-<a href="https://www.youtube.com/@akiockist?sub_confirmation=1"><img src="https://custom-icon-badges.demolab.com/badge/-Subscribe-red?style=for-the-badge&logo=video&logoColor=white"></a>&nbsp;&nbsp;
-<a href="https://github.com/AkioCkist?tab=repositories&sort=stargazers"><img src="https://custom-icon-badges.demolab.com/github/stars/AkioCkist?color=55960c&style=for-the-badge&labelColor=488207&logo=star" alt="Total stars"></a>&nbsp;&nbsp;
-<a href="https://github.com/AkioCkist?tab=followers"><img src="https://custom-icon-badges.demolab.com/github/followers/AkioCkist?color=236ad3&labelColor=1155ba&style=for-the-badge&logo=person-add&label=Follow&logoColor=white" alt="Followers"></a>
+<a href="https://www.youtube.com/@akiockist?sub_confirmation=1"><img src="https://custom-icon-badges.demolab.com/badge/-Subscribe-2A6568?style=for-the-badge&logo=video&logoColor=white"></a>&nbsp;&nbsp;
+<a href="https://github.com/AkioCkist?tab=repositories&sort=stargazers"><img src="https://custom-icon-badges.demolab.com/github/stars/AkioCkist?color=2A6568&style=for-the-badge&labelColor=424547&logo=star" alt="Total stars"></a>&nbsp;&nbsp;
+<a href="https://github.com/AkioCkist?tab=followers"><img src="https://custom-icon-badges.demolab.com/github/followers/AkioCkist?color=597E87&labelColor=2A6568&style=for-the-badge&logo=person-add&label=Follow&logoColor=white" alt="Followers"></a>
+</p>
+
+<br/>
+
+<p align="center">
+  <img src="./image/image.jpeg" alt="Akio Ckist" width="100%">
 </p>
 
 <br/>
@@ -38,58 +44,32 @@
 <details open> 
   <summary><h2>📘 My Top Open Source Projects</h2></summary>
 
-  <!-- Repo info cards - https://github.com/anuraghazra/github-readme-stats -->
-  <!-- Small repo cards (fork) - https://github.com/DenverCoder1/github-readme-stats -->
-<p align="left">
-  <a href="https://github.com/AkioCkist/y2akio">
-    <img src="https://github-stats-extended.vercel.app/api/pin/?username=AkioCkist&repo=y2akio&theme=react&bg_color=1F222E&title_color=F85D7F&hide_border=true&icon_color=F8D866&show_icons=false&card_width=400" alt="y2akio">
-  </a>
-  <a href="https://github.com/AkioCkist/DPIAkio">
-    <img src="https://github-stats-extended.vercel.app/api/pin/?username=AkioCkist&repo=DPIAkio&theme=react&bg_color=1F222E&title_color=F85D7F&hide_border=true&icon_color=F8D866&show_icons=false&card_width=400" alt="DPIAkio">
-  </a>
-  <a href="https://github.com/AkioCkist/teacher-ai">
-    <img src="https://github-stats-extended.vercel.app/api/pin/?username=AkioCkist&repo=teacher-ai&theme=react&bg_color=1F222E&title_color=F85D7F&hide_border=true&icon_color=F8D866&show_icons=false&card_width=400" alt="teacher-ai">
-  </a>
-  <a href="https://github.com/AkioCkist/Facebook-Story-Saver">
-    <img src="https://github-stats-extended.vercel.app/api/pin/?username=AkioCkist&repo=Facebook-Story-Saver&theme=react&bg_color=1F222E&title_color=F85D7F&hide_border=true&icon_color=F8D866&show_icons=false&card_width=400" alt="Facebook-Story-Saver">
-  </a>
-  <a href="https://github.com/AkioCkist/debt_ledger">
-    <img src="https://github-stats-extended.vercel.app/api/pin/?username=AkioCkist&repo=debt_ledger&theme=react&bg_color=1F222E&title_color=F85D7F&hide_border=true&icon_color=F8D866&show_icons=false&card_width=400" alt="debt_ledger">
-  </a>
-  <a href="https://github.com/AkioCkist/Oremus">
-    <img src="https://github-stats-extended.vercel.app/api/pin/?username=AkioCkist&repo=Oremus&theme=react&bg_color=1F222E&title_color=F85D7F&hide_border=true&icon_color=F8D866&show_icons=false&card_width=400" alt="Oremus">
-  </a>
-  <a href="https://github.com/AkioCkist/GalleryAkio">
-    <img src="https://github-stats-extended.vercel.app/api/pin/?username=AkioCkist&repo=GalleryAkio&theme=react&bg_color=1F222E&title_color=F85D7F&hide_border=true&icon_color=F8D866&show_icons=false&card_width=400" alt="GalleryAkio">
-  </a>
-  <a href="https://github.com/AkioCkist/malware_scanner">
-    <img src="https://github-stats-extended.vercel.app/api/pin/?username=AkioCkist&repo=malware_scanner&theme=react&bg_color=1F222E&title_color=F85D7F&hide_border=true&icon_color=F8D866&show_icons=false&card_width=400" alt="malware_scanner">
-  </a>
-  <a href="https://github.com/AkioCkist/face_reg">
-    <img src="https://github-stats-extended.vercel.app/api/pin/?username=AkioCkist&repo=face_reg&theme=react&bg_color=1F222E&title_color=F85D7F&hide_border=true&icon_color=F8D866&show_icons=false&card_width=400" alt="face_reg">
-  </a>
-  <a href="https://github.com/AkioCkist/daily_vocabulary">
-    <img src="https://github-stats-extended.vercel.app/api/pin/?username=AkioCkist&repo=daily_vocabulary&theme=react&bg_color=1F222E&title_color=F85D7F&hide_border=true&icon_color=F8D866&show_icons=false&card_width=400" alt="daily_vocabulary">
-  </a>
-</p>
+  <!-- Repo cards: 3 columns, fixed description_lines_count so every card has the same height -->
+  <p align="center">
+    <a href="https://github.com/AkioCkist/DPIAkio"><img width="32%" src="https://github-stats-extended.vercel.app/api/pin/?username=AkioCkist&repo=DPIAkio&bg_color=343A3C&title_color=EBFEFF&text_color=EBFEFF&icon_color=597E87&border_color=2A6568&description_lines_count=3&show_icons=false&card_width=400" alt="DPIAkio"></a>
+    <a href="https://github.com/AkioCkist/Oremus"><img width="32%" src="https://github-stats-extended.vercel.app/api/pin/?username=AkioCkist&repo=Oremus&bg_color=343A3C&title_color=EBFEFF&text_color=EBFEFF&icon_color=597E87&border_color=2A6568&description_lines_count=3&show_icons=false&card_width=400" alt="Oremus"></a>
+    <a href="https://github.com/AkioCkist/malware_scanner"><img width="32%" src="https://github-stats-extended.vercel.app/api/pin/?username=AkioCkist&repo=malware_scanner&bg_color=343A3C&title_color=EBFEFF&text_color=EBFEFF&icon_color=597E87&border_color=2A6568&description_lines_count=3&show_icons=false&card_width=400" alt="malware_scanner"></a>
+    <a href="https://github.com/AkioCkist/teacher-ai"><img width="32%" src="https://github-stats-extended.vercel.app/api/pin/?username=AkioCkist&repo=teacher-ai&bg_color=343A3C&title_color=EBFEFF&text_color=EBFEFF&icon_color=597E87&border_color=2A6568&description_lines_count=3&show_icons=false&card_width=400" alt="teacher-ai"></a>
+    <a href="https://github.com/AkioCkist/face_reg"><img width="32%" src="https://github-stats-extended.vercel.app/api/pin/?username=AkioCkist&repo=face_reg&bg_color=343A3C&title_color=EBFEFF&text_color=EBFEFF&icon_color=597E87&border_color=2A6568&description_lines_count=3&show_icons=false&card_width=400" alt="face_reg"></a>
+    <a href="https://github.com/AkioCkist/Facebook-Story-Saver"><img width="32%" src="https://github-stats-extended.vercel.app/api/pin/?username=AkioCkist&repo=Facebook-Story-Saver&bg_color=343A3C&title_color=EBFEFF&text_color=EBFEFF&icon_color=597E87&border_color=2A6568&description_lines_count=3&show_icons=false&card_width=400" alt="Facebook-Story-Saver"></a>
+    <a href="https://github.com/AkioCkist/y2akio"><img width="32%" src="https://github-stats-extended.vercel.app/api/pin/?username=AkioCkist&repo=y2akio&bg_color=343A3C&title_color=EBFEFF&text_color=EBFEFF&icon_color=597E87&border_color=2A6568&description_lines_count=3&show_icons=false&card_width=400" alt="y2akio"></a>
+    <a href="https://github.com/AkioCkist/debt_ledger"><img width="32%" src="https://github-stats-extended.vercel.app/api/pin/?username=AkioCkist&repo=debt_ledger&bg_color=343A3C&title_color=EBFEFF&text_color=EBFEFF&icon_color=597E87&border_color=2A6568&description_lines_count=3&show_icons=false&card_width=400" alt="debt_ledger"></a>
+    <a href="https://github.com/AkioCkist/daily_vocabulary"><img width="32%" src="https://github-stats-extended.vercel.app/api/pin/?username=AkioCkist&repo=daily_vocabulary&bg_color=343A3C&title_color=EBFEFF&text_color=EBFEFF&icon_color=597E87&border_color=2A6568&description_lines_count=3&show_icons=false&card_width=400" alt="daily_vocabulary"></a>
+  </p>
 
 <a href="https://github.com/AkioCkist?tab=repositories">
-  <img alt="All Repositories" title="All Repositories" src="https://custom-icon-badges.demolab.com/badge/-Click%20Here%20For%20All%20My%20Repos-1F222E?style=for-the-badge&logoColor=white&logo=repo"/>
+  <img alt="All Repositories" title="All Repositories" src="https://custom-icon-badges.demolab.com/badge/-Click%20Here%20For%20All%20My%20Repos-343A3C?style=for-the-badge&logoColor=white&logo=repo"/>
 </a>
 </details>
 
 <details open> 
   <summary><h2>📕 Top Projects I've Contributed To</h2></summary>
 
-  <!-- Small repo cards https://github.com/DenverCoder1/github-readme-stats -->
-  <p align="left">
-    <a href="https://github.com/khang-ngo4444/Partyyy">
-      <img src="https://github-stats-extended.vercel.app/api/pin/?username=khang-ngo4444&repo=Partyyy&theme=react&bg_color=1F222E&title_color=F85D7F&hide_border=true&icon_color=F8D866&show_icons=false&card_width=400" alt="Partyyy">
-    </a>
-    <a href="https://github.com/3HoTuan3/TestingAutomation">
-      <img src="https://github-stats-extended.vercel.app/api/pin/?username=3HoTuan3&repo=TestingAutomation&theme=react&bg_color=1F222E&title_color=F85D7F&hide_border=true&icon_color=F8D866&show_icons=false&card_width=400" alt="TestingAutomation">
-    </a>
+  <p align="center">
+    <a href="https://github.com/khang-ngo4444/Partyyy"><img width="32%" src="https://github-stats-extended.vercel.app/api/pin/?username=khang-ngo4444&repo=Partyyy&bg_color=343A3C&title_color=EBFEFF&text_color=EBFEFF&icon_color=597E87&border_color=2A6568&description_lines_count=3&show_icons=false&card_width=400" alt="Partyyy"></a>
+    <a href="https://github.com/3HoTuan3/TestingAutomation"><img width="32%" src="https://github-stats-extended.vercel.app/api/pin/?username=3HoTuan3&repo=TestingAutomation&bg_color=343A3C&title_color=EBFEFF&text_color=EBFEFF&icon_color=597E87&border_color=2A6568&description_lines_count=3&show_icons=false&card_width=400" alt="TestingAutomation"></a>
   </p>
+
 </details>
 
 <details> 
@@ -99,18 +79,18 @@
 
   <!-- prettier-ignore-start -->
 <!-- BEGIN YOUTUBE-CARDS -->
-<a href="https://www.youtube.com/watch?v=FEojac3cCJs"><img src="https://ytcards.demolab.com/?id=FEojac3cCJs&title=ICWNT+1+1&lang=en&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=2&width=250&border_radius=5" alt="ICWNT 1 1" title="ICWNT 1 1"></a>
-<a href="https://www.youtube.com/watch?v=kRhfNbDh14Q"><img src="https://ytcards.demolab.com/?id=kRhfNbDh14Q&title=Ch%C3%BAc+m%E1%BB%ABng+sinh+nh%E1%BA%ADt+Ly.&lang=en&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=2&width=250&border_radius=5" alt="Chúc mừng sinh nhật Ly." title="Chúc mừng sinh nhật Ly."></a>
-<a href="https://www.youtube.com/watch?v=Fo8ZflzPjL8"><img src="https://ytcards.demolab.com/?id=Fo8ZflzPjL8&title=choais&lang=en&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=2&width=250&border_radius=5" alt="choais" title="choais"></a>
-<a href="https://www.youtube.com/watch?v=6SX1p_cHMoQ"><img src="https://ytcards.demolab.com/?id=6SX1p_cHMoQ&title=Mood+by+some+editors&lang=en&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=2&width=250&border_radius=5" alt="Mood by some editors" title="Mood by some editors"></a>
-<a href="https://www.youtube.com/watch?v=r72OLdBSzmQ"><img src="https://ytcards.demolab.com/?id=r72OLdBSzmQ&title=Nenenenenene+by+m%C3%B2u&lang=en&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=2&width=250&border_radius=5" alt="Nenenenenene by mòu" title="Nenenenenene by mòu"></a>
-<a href="https://www.youtube.com/watch?v=1XshD1aX0lA"><img src="https://ytcards.demolab.com/?id=1XshD1aX0lA&title=nothing+last&lang=en&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=2&width=250&border_radius=5" alt="nothing last" title="nothing last"></a>
-<a href="https://www.youtube.com/watch?v=jP2-fGpTaC0"><img src="https://ytcards.demolab.com/?id=jP2-fGpTaC0&title=TTYCA+%7C+sfx+by+%40l0ng292+(Free+PF)&lang=en&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=2&width=250&border_radius=5" alt="TTYCA | sfx by @l0ng292 (Free PF)" title="TTYCA | sfx by @l0ng292 (Free PF)"></a>
-<a href="https://www.youtube.com/watch?v=gCl3idGXM_c"><img src="https://ytcards.demolab.com/?id=gCl3idGXM_c&title=Ame+Wo+Matsu+demo&lang=en&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=2&width=250&border_radius=5" alt="Ame Wo Matsu demo" title="Ame Wo Matsu demo"></a>
-<a href="https://www.youtube.com/watch?v=SZe5Fpcf7pk"><img src="https://ytcards.demolab.com/?id=SZe5Fpcf7pk&title=Akuma+no+Ko+-+HBD+%40PerfB1709+%7C+BO2+Edit&lang=en&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=2&width=250&border_radius=5" alt="Akuma no Ko - HBD @PerfB1709 | BO2 Edit" title="Akuma no Ko - HBD @PerfB1709 | BO2 Edit"></a>
-<a href="https://www.youtube.com/watch?v=cBBhtZcsb-g"><img src="https://ytcards.demolab.com/?id=cBBhtZcsb-g&title=A+Million+Possibilities+by+4+Editors+(Clips+in+desc.)&lang=en&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=2&width=250&border_radius=5" alt="A Million Possibilities by 4 Editors (Clips in desc.)" title="A Million Possibilities by 4 Editors (Clips in desc.)"></a>
-<a href="https://www.youtube.com/watch?v=dz7ZTm8sHq0"><img src="https://ytcards.demolab.com/?id=dz7ZTm8sHq0&title=Coffee+w%2F+%40akiockist+(clips+in+desc.)&lang=en&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=2&width=250&border_radius=5" alt="Coffee w/ @akiockist (clips in desc.)" title="Coffee w/ @akiockist (clips in desc.)"></a>
-<a href="https://www.youtube.com/watch?v=x6569etqfyo"><img src="https://ytcards.demolab.com/?id=x6569etqfyo&title=%E4%BE%8B%E3%81%88%E8%B2%AC%E3%82%81%E8%8B%A6%E3%81%8C%E6%9D%A5%E3%82%88%E3%81%86%E3%81%A8%E3%82%82&lang=en&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=2&width=250&border_radius=5" alt="例え責め苦が来ようとも" title="例え責め苦が来ようとも"></a>
+<a href="https://www.youtube.com/watch?v=FEojac3cCJs"><img src="https://ytcards.demolab.com/?id=FEojac3cCJs&title=ICWNT+1+1&lang=en&background_color=%23343A3C&title_color=%23EBFEFF&stats_color=%23597E87&max_title_lines=2&width=250&border_radius=5" alt="ICWNT 1 1" title="ICWNT 1 1"></a>
+<a href="https://www.youtube.com/watch?v=kRhfNbDh14Q"><img src="https://ytcards.demolab.com/?id=kRhfNbDh14Q&title=Ch%C3%BAc+m%E1%BB%ABng+sinh+nh%E1%BA%ADt+Ly.&lang=en&background_color=%23343A3C&title_color=%23EBFEFF&stats_color=%23597E87&max_title_lines=2&width=250&border_radius=5" alt="Chúc mừng sinh nhật Ly." title="Chúc mừng sinh nhật Ly."></a>
+<a href="https://www.youtube.com/watch?v=Fo8ZflzPjL8"><img src="https://ytcards.demolab.com/?id=Fo8ZflzPjL8&title=choais&lang=en&background_color=%23343A3C&title_color=%23EBFEFF&stats_color=%23597E87&max_title_lines=2&width=250&border_radius=5" alt="choais" title="choais"></a>
+<a href="https://www.youtube.com/watch?v=6SX1p_cHMoQ"><img src="https://ytcards.demolab.com/?id=6SX1p_cHMoQ&title=Mood+by+some+editors&lang=en&background_color=%23343A3C&title_color=%23EBFEFF&stats_color=%23597E87&max_title_lines=2&width=250&border_radius=5" alt="Mood by some editors" title="Mood by some editors"></a>
+<a href="https://www.youtube.com/watch?v=r72OLdBSzmQ"><img src="https://ytcards.demolab.com/?id=r72OLdBSzmQ&title=Nenenenenene+by+m%C3%B2u&lang=en&background_color=%23343A3C&title_color=%23EBFEFF&stats_color=%23597E87&max_title_lines=2&width=250&border_radius=5" alt="Nenenenenene by mòu" title="Nenenenenene by mòu"></a>
+<a href="https://www.youtube.com/watch?v=1XshD1aX0lA"><img src="https://ytcards.demolab.com/?id=1XshD1aX0lA&title=nothing+last&lang=en&background_color=%23343A3C&title_color=%23EBFEFF&stats_color=%23597E87&max_title_lines=2&width=250&border_radius=5" alt="nothing last" title="nothing last"></a>
+<a href="https://www.youtube.com/watch?v=jP2-fGpTaC0"><img src="https://ytcards.demolab.com/?id=jP2-fGpTaC0&title=TTYCA+%7C+sfx+by+%40l0ng292+(Free+PF)&lang=en&background_color=%23343A3C&title_color=%23EBFEFF&stats_color=%23597E87&max_title_lines=2&width=250&border_radius=5" alt="TTYCA | sfx by @l0ng292 (Free PF)" title="TTYCA | sfx by @l0ng292 (Free PF)"></a>
+<a href="https://www.youtube.com/watch?v=gCl3idGXM_c"><img src="https://ytcards.demolab.com/?id=gCl3idGXM_c&title=Ame+Wo+Matsu+demo&lang=en&background_color=%23343A3C&title_color=%23EBFEFF&stats_color=%23597E87&max_title_lines=2&width=250&border_radius=5" alt="Ame Wo Matsu demo" title="Ame Wo Matsu demo"></a>
+<a href="https://www.youtube.com/watch?v=SZe5Fpcf7pk"><img src="https://ytcards.demolab.com/?id=SZe5Fpcf7pk&title=Akuma+no+Ko+-+HBD+%40PerfB1709+%7C+BO2+Edit&lang=en&background_color=%23343A3C&title_color=%23EBFEFF&stats_color=%23597E87&max_title_lines=2&width=250&border_radius=5" alt="Akuma no Ko - HBD @PerfB1709 | BO2 Edit" title="Akuma no Ko - HBD @PerfB1709 | BO2 Edit"></a>
+<a href="https://www.youtube.com/watch?v=cBBhtZcsb-g"><img src="https://ytcards.demolab.com/?id=cBBhtZcsb-g&title=A+Million+Possibilities+by+4+Editors+(Clips+in+desc.)&lang=en&background_color=%23343A3C&title_color=%23EBFEFF&stats_color=%23597E87&max_title_lines=2&width=250&border_radius=5" alt="A Million Possibilities by 4 Editors (Clips in desc.)" title="A Million Possibilities by 4 Editors (Clips in desc.)"></a>
+<a href="https://www.youtube.com/watch?v=dz7ZTm8sHq0"><img src="https://ytcards.demolab.com/?id=dz7ZTm8sHq0&title=Coffee+w%2F+%40akiockist+(clips+in+desc.)&lang=en&background_color=%23343A3C&title_color=%23EBFEFF&stats_color=%23597E87&max_title_lines=2&width=250&border_radius=5" alt="Coffee w/ @akiockist (clips in desc.)" title="Coffee w/ @akiockist (clips in desc.)"></a>
+<a href="https://www.youtube.com/watch?v=x6569etqfyo"><img src="https://ytcards.demolab.com/?id=x6569etqfyo&title=%E4%BE%8B%E3%81%88%E8%B2%AC%E3%82%81%E8%8B%A6%E3%81%8C%E6%9D%A5%E3%82%88%E3%81%86%E3%81%A8%E3%82%82&lang=en&background_color=%23343A3C&title_color=%23EBFEFF&stats_color=%23597E87&max_title_lines=2&width=250&border_radius=5" alt="例え責め苦が来ようとも" title="例え責め苦が来ようとも"></a>
 <!-- END YOUTUBE-CARDS -->
   <!-- prettier-ignore-end -->
   
@@ -294,7 +274,7 @@
   <!-- GitHub Readme Streak Stats - https://github.com/DenverCoder1/github-readme-streak-stats -->
   <p>
     <a href="https://github.com/DenverCoder1/github-readme-streak-stats">
-      <img title="🔥 Get streak stats for your profile at git.io/streak-stats" alt="AkioCkist's streak" src="https://github-readme-streak-stats-eight.vercel.app/?user=AkioCkist&theme=monokai-metallian&hide_border=true&short_numbers=true"/>
+      <img title="🔥 Get streak stats for your profile at git.io/streak-stats" alt="AkioCkist's streak" src="https://github-readme-streak-stats-eight.vercel.app/?user=AkioCkist&background=343A3C&border=2A6568&stroke=424547&ring=2A6568&fire=597E87&currStreakNum=EBFEFF&sideNums=EBFEFF&currStreakLabel=597E87&sideLabels=597E87&dates=EBFEFF&short_numbers=true"/>
     </a>
     <p>🔥 Get streak stats for your profile at <a href="https://git.io/streak-stats">git.io/streak-stats</a></p>
   </p>
@@ -303,15 +283,15 @@
 
   <!-- https://github.com/anuraghazra/github-readme-stats -->
 
-  <a href="https://github.com/anuraghazra/github-readme-stats"><img alt="AkioCkist's Github Stats" src="https://denvercoder1-github-readme-stats.vercel.app/api/?username=AkioCkist&show_icons=true&include_all_commits=true&count_private=true&theme=react&hide_border=true&bg_color=1F222E&title_color=F85D7F&icon_color=F8D866" height="192px"/></a>
-  <a href="https://github.com/anuraghazra/github-readme-stats"><img alt="AkioCkist's Top Languages" src="https://denvercoder1-github-readme-stats.vercel.app/api/top-langs/?username=AkioCkist&langs_count=8&layout=compact&theme=react&hide_border=true&bg_color=1F222E&title_color=F85D7F&icon_color=F8D866&hide=Jupyter%20Notebook,Roff" height="192px"/></a>
+  <a href="https://github.com/anuraghazra/github-readme-stats"><img alt="AkioCkist's Github Stats" src="https://denvercoder1-github-readme-stats.vercel.app/api/?username=AkioCkist&show_icons=true&include_all_commits=true&count_private=true&bg_color=343A3C&title_color=EBFEFF&text_color=EBFEFF&icon_color=597E87&border_color=2A6568" height="192px"/></a>
+  <a href="https://github.com/anuraghazra/github-readme-stats"><img alt="AkioCkist's Top Languages" src="https://denvercoder1-github-readme-stats.vercel.app/api/top-langs/?username=AkioCkist&langs_count=8&layout=compact&bg_color=343A3C&title_color=EBFEFF&text_color=EBFEFF&icon_color=597E87&border_color=2A6568&hide=Jupyter%20Notebook,Roff" height="192px"/></a>
   <br/>
 
   <b>Note:</b> Top languages is only a metric of the languages my public code consists of and doesn't reflect experience or skill level.
   
   <!-- https://github.com/ashutosh00710/github-readme-activity-graph -->
 
-  <a href="https://github.com/ashutosh00710/github-readme-activity-graph"><img alt="AkioCkist's Activity Graph" src="https://github-readme-activity-graph.vercel.app/graph/?username=AkioCkist&bg_color=1F222E&color=F8D866&line=F85D7F&point=FFFFFF&hide_border=true" /></a>
+  <a href="https://github.com/ashutosh00710/github-readme-activity-graph"><img alt="AkioCkist's Activity Graph" src="https://github-readme-activity-graph.vercel.app/graph/?username=AkioCkist&bg_color=343A3C&color=EBFEFF&line=597E87&point=EBFEFF&hide_border=true" /></a>
 </details>
 
 <details> 
