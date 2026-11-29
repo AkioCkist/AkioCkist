@@ -13,13 +13,17 @@
     <img src="https://readme-typing-svg.demolab.com/?lines=Full-stack%20Web%20And%20App%20Developer;Sleepy%20Weeb;Femboy%20Enjoyer;What%20You%20See%20Is%20What%20You%20Get&font=Fira%20Code&center=true&width=560&height=45&color=597E87&vCenter=true&pause=200&size=22" /></a>
 </p>
 
-<!-- Social links: text badges, no colourful icons -->
+<!-- Social icons section -->
 <p align="center">
-  <a href="https://www.youtube.com/@akiockist"><img src="https://img.shields.io/badge/%E2%86%97-YOUTUBE-2A6568?style=for-the-badge&labelColor=343A3C" alt="YOUTUBE"></a>
-  <a href="https://www.facebook.com/danchoiteibuck"><img src="https://img.shields.io/badge/%E2%86%97-FACEBOOK-2A6568?style=for-the-badge&labelColor=343A3C" alt="FACEBOOK"></a>
-  <a href="https://akiockist.xyz"><img src="https://img.shields.io/badge/%E2%86%97-PORTFOLIO-2A6568?style=for-the-badge&labelColor=343A3C" alt="PORTFOLIO"></a>
-  <a href="https://t.me/AkioCkist"><img src="https://img.shields.io/badge/%E2%86%97-TELEGRAM-2A6568?style=for-the-badge&labelColor=343A3C" alt="TELEGRAM"></a>
-  <a href="https://discord.gg/77tNJUdQHS"><img src="https://img.shields.io/badge/%E2%86%97-DISCORD-2A6568?style=for-the-badge&labelColor=343A3C" alt="DISCORD"></a>
+  <a href="https://www.youtube.com/@akiockist"><img width="48px" alt="Youtube" title="Youtube" src="./logo/youtube.png"></a>
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://www.facebook.com/danchoiteibuck"><img width="48px" alt="Facebook" title="Facebook" src="./logo/facebook.png"></a>
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://akiockist.xyz"><img width="48px" alt="Portfolio" title="Portfolio" src="./logo/portfolio.png"></a>
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://t.me/AkioCkist"><img width="48px" alt="Telegram" title="Telegram" src="./logo/telegram.png"></a>
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://discord.gg/77tNJUdQHS"><img width="48px" alt="Discord" title="Discord" src="./logo/discord.png"></a>
 </p>
 
 <p align="center">
@@ -75,7 +79,7 @@
     <a href="https://github.com/AkioCkist/daily_vocabulary"><img width="32%" src="https://github-stats-extended.vercel.app/api/pin/?username=AkioCkist&repo=daily_vocabulary&bg_color=343A3C&title_color=EBFEFF&text_color=EBFEFF&icon_color=597E87&border_color=2A6568&description_lines_count=3&show_icons=false&card_width=400" alt="daily_vocabulary"></a>
   </p>
 
-<p align="center">
+<p align="left">
   <a href="https://github.com/AkioCkist?tab=repositories"><img alt="All Repositories" src="https://img.shields.io/badge/%E2%86%97-VIEW_ALL_REPOSITORIES-2A6568?style=for-the-badge&labelColor=343A3C"></a>
 </p>
 </details>
