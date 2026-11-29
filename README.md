@@ -1,7 +1,3 @@
-<p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=6&color=0:343A3C,50:2A6568,100:597E87" alt="">
-</p>
-
 <!-- Welcome to my Readme.md code, feel free to clone my template as you needed just gimme a hug as credit, thanks <3 -->
 <p align="center">
   <img src="./logo.png" alt="Logo">
