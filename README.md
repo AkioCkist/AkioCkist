@@ -41,7 +41,7 @@
 <br/>
 
 <p align="center">
-  <sub>━━━━━━━━━━━━━━━━━━━━ ◆ ━━━━━━━━━━━━━━━━━━━━</sub>
+  <sub>━━━━━━━━━━━━━━━━━━━━ ━━━━━━━━━━━━━━━━━━━━</sub>
 </p>
 
 <div align="center">
@@ -64,7 +64,7 @@
 <br/>
 
 <details open> 
-  <summary><h2>◆ 01 &nbsp;/&nbsp; SELECTED WORK</h2></summary>
+  <summary><h2>01 &nbsp;/&nbsp; SELECTED WORK</h2></summary>
 
   <!-- Repo cards: 3 columns, fixed description_lines_count so every card has the same height -->
   <p align="center">
@@ -85,7 +85,7 @@
 </details>
 
 <details open> 
-  <summary><h2>◆ 02 &nbsp;/&nbsp; CONTRIBUTIONS</h2></summary>
+  <summary><h2>02 &nbsp;/&nbsp; CONTRIBUTIONS</h2></summary>
 
   <p align="left">
     <a href="https://github.com/khang-ngo4444/Partyyy"><img width="32%" src="https://github-stats-extended.vercel.app/api/pin/?username=khang-ngo4444&repo=Partyyy&bg_color=343A3C&title_color=EBFEFF&text_color=EBFEFF&icon_color=597E87&border_color=2A6568&description_lines_count=3&show_icons=false&card_width=400" alt="Partyyy"></a>
@@ -95,7 +95,7 @@
 </details>
 
 <details> 
-  <summary><h2>◆ 03 &nbsp;/&nbsp; LATEST VIDEOS</h2></summary>
+  <summary><h2>03 &nbsp;/&nbsp; LATEST VIDEOS</h2></summary>
 
   <!-- YouTube Cards - https://github.com/DenverCoder1/github-readme-youtube-cards -->
 
@@ -121,7 +121,7 @@
 </details>
 
 <details> 
-  <summary><h2>◆ 04 &nbsp;/&nbsp; TOOLBOX</h2></summary>
+  <summary><h2>04 &nbsp;/&nbsp; TOOLBOX</h2></summary>
   <!-- Some badges are from https://github.com/Ileriayo/markdown-badges -->
 
   <h3>▸ Languages &amp; Markup</h3>
@@ -264,7 +264,7 @@
 </details>
 
 <details>
-  <summary><h2>◆ 05 &nbsp;/&nbsp; AI STACK</h2></summary>
+  <summary><h2>05 &nbsp;/&nbsp; AI STACK</h2></summary>
 
   <h3>▸ Large Language Models</h3>
   <p>
@@ -291,7 +291,7 @@
 </details>
 
 <details> 
-  <summary><h2>◆ 06 &nbsp;/&nbsp; STATS &amp; ACTIVITY</h2></summary>
+  <summary><h2>06 &nbsp;/&nbsp; STATS &amp; ACTIVITY</h2></summary>
 
   <h3>▸ Streak</h3>
 
