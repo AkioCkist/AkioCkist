@@ -314,7 +314,7 @@
   
   <!-- https://github.com/ashutosh00710/github-readme-activity-graph -->
 
-  <a href="https://github.com/ashutosh00710/github-readme-activity-graph"><img alt="AkioCkist's Activity Graph" src="https://github-readme-activity-graph.vercel.app/graph/?username=AkioCkist&bg_color=343A3C&color=EBFEFF&line=597E87&point=EBFEFF&hide_border=true" /></a>
+  <a href="https://github.com/ashutosh00710/github-readme-activity-graph"><img alt="AkioCkist's Activity Graph" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=AkioCkist&bg_color=343A3C&color=EBFEFF&line=597E87&point=EBFEFF&hide_border=true" /></a>
 </details>
 
 <div align="center">
