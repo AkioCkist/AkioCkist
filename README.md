@@ -79,7 +79,7 @@
     <a href="https://github.com/AkioCkist/daily_vocabulary"><img width="32%" src="https://github-stats-extended.vercel.app/api/pin/?username=AkioCkist&repo=daily_vocabulary&bg_color=343A3C&title_color=EBFEFF&text_color=EBFEFF&icon_color=597E87&border_color=2A6568&description_lines_count=3&show_icons=false&card_width=400" alt="daily_vocabulary"></a>
   </p>
 
-<p align="center">
+<p align="left">
   <a href="https://github.com/AkioCkist?tab=repositories"><img alt="All Repositories" src="https://img.shields.io/badge/%E2%86%97-VIEW_ALL_REPOSITORIES-2A6568?style=for-the-badge&labelColor=343A3C"></a>
 </p>
 </details>
@@ -306,8 +306,8 @@
 
   <!-- https://github.com/anuraghazra/github-readme-stats -->
 
-  <a href="https://github.com/anuraghazra/github-readme-stats"><img alt="AkioCkist's Github Stats" src="https://denvercoder1-github-readme-stats.vercel.app/api/?username=AkioCkist&show_icons=true&include_all_commits=true&count_private=true&bg_color=343A3C&title_color=EBFEFF&text_color=EBFEFF&icon_color=597E87&border_color=2A6568" height="192px"/></a>
-  <a href="https://github.com/anuraghazra/github-readme-stats"><img alt="AkioCkist's Top Languages" src="https://denvercoder1-github-readme-stats.vercel.app/api/top-langs/?username=AkioCkist&langs_count=8&layout=compact&bg_color=343A3C&title_color=EBFEFF&text_color=EBFEFF&icon_color=597E87&border_color=2A6568&hide=Jupyter%20Notebook,Roff" height="192px"/></a>
+  <a href="https://github.com/stats-organization/github-stats-extended"><img alt="AkioCkist's Github Stats" src="https://github-stats-extended.vercel.app/api/?username=AkioCkist&show_icons=true&include_all_commits=true&count_private=true&bg_color=343A3C&title_color=EBFEFF&text_color=EBFEFF&icon_color=597E87&border_color=2A6568" height="192px"/></a>
+  <a href="https://github.com/stats-organization/github-stats-extended"><img alt="AkioCkist's Top Languages" src="https://github-stats-extended.vercel.app/api/top-langs/?username=AkioCkist&langs_count=8&layout=compact&bg_color=343A3C&title_color=EBFEFF&text_color=EBFEFF&icon_color=597E87&border_color=2A6568&hide=Jupyter%20Notebook,Roff" height="192px"/></a>
   <br/>
 
   <b>Note:</b> Top languages is only a metric of the languages my public code consists of and doesn't reflect experience or skill level.
